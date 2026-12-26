@@ -67,7 +67,7 @@ sequenceDiagram
 
 | Stage | Source | In this guide |
 |---|---|---|
-| Clinical (cTNM) | Mostly imaging (CT, MRI, PET-CT), plus examination and endoscopy | Out of scope |
+| Clinical (cTNM) | Mostly imaging (CT, MRI, PET-CT), plus examination and endoscopy | Imaging view only, see [Imaging Report](StructureDefinition-ImagingReport.html). The MDT-agreed stage is out of scope |
 | Pathological (pTNM, ypTNM after neoadjuvant therapy) | Pathology report | pCR0910-0940, see [Profiles](profiles.html) |
 | Integrated stage | MDT, combining both | Out of scope |
 {:.grid}
@@ -101,6 +101,7 @@ NHS England lists pathology as a possible future diagnostic area for the registr
 
 ### Out of Scope
 
-- The radiology report and its content
-- Clinical (cTNM) and integrated staging
+- A FHIR profile of the radiology report - see [HL7 Europe Imaging Report](https://hl7.eu/fhir/imaging/en/).
+  Its content is described by the [Imaging Report logical model](StructureDefinition-ImagingReport.html)
+- MDT-agreed final pretreatment and integrated staging
 - Radiology workflow (ordering, scheduling and reporting of imaging)
