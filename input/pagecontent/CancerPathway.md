@@ -144,7 +144,7 @@ from:
 | `CancerConditionAtDiagnosis.[biomarker]` | Ki-67 pCR7000/7010, MMR IHC pCR7020-7050 | [Tumor Marker Test](StructureDefinition-TumorMarkerTest.html); genomic results in the [genomic report](Genomics.html) |
 | `CancerStage` (type Pathological, classificationType TNM, value) | TNM Coding Edition pCR6980, T/N/M pCR0910-0930, Stage Grouping pCR0940, Neoadjuvant Therapy Indicator pCR1000 | [TNM Primary Tumor](StructureDefinition-TNMPrimaryTumorCategory.html), [Regional Nodes](StructureDefinition-TNMRegionalNodesCategory.html), [Distant Metastases](StructureDefinition-TNMDistantMetastasesCategory.html), [Stage Group](StructureDefinition-TNMStageGroup.html) |
 | `CancerStage.surgeryReference` | Specimen Nature pCR0970, Pathology Investigation Type pCR0760 | The resection specimen ([Cancer Pathology Specimen](StructureDefinition-CancerPathologySpecimen.html)) in the report |
-| `CancerStage` (type Clinical), `imagingReference`; `Imaging` | - | Not in this guide - imaging and the MDT |
+| `CancerStage` (type Clinical), `imagingReference`; `Imaging` | - | Imaging view only - [Cancer Imaging Report](StructureDefinition-CancerImagingComposition.html). The MDT-agreed stage is not in this guide |
 {:.grid}
 
 Differences, and what is still **Open**:

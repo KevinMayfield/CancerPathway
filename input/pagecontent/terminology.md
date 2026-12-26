@@ -36,6 +36,17 @@ binds to them as **required**; the profiles bind to them as **extensible** or
 | pCR7020-pCR7050 MLH1, PMS2, MSH2, MSH6 Nuclear Expression Intact | [COSD Nuclear Expression Intact](ValueSet-cosd-nuclear-expression-intact.html) |
 {:.grid}
 
+### COSD imaging codes
+
+From the [COSD User Guide v10](https://digital.nhs.uk/ndrs/data/data-sets/cosd/cosd-user-guide-v10/core---imaging).
+
+| COSD item | ValueSet |
+|---|---|
+| CR6780 Imaging Outcome | [COSD Imaging Outcome](ValueSet-cosd-imaging-outcome.html) |
+| CR0330 Cancer Imaging Modality | [COSD Cancer Imaging Modality](ValueSet-cosd-cancer-imaging-modality.html) |
+| CR3000 Anatomical Side (Imaging) | [COSD Anatomical Side (Imaging)](ValueSet-cosd-imaging-anatomical-side.html) |
+{:.grid}
+
 ### SNOMED CT and ICD-10
 
 COSD allows any SNOMED code for topography and morphology, with the edition
@@ -53,6 +64,7 @@ SNOMED II/3/RT T and M codes are not included.
 
 | Use | ValueSet |
 |---|---|
+| Clinical TNM categories and stage group | [Clinical TNM Code](ValueSet-clinical-tnm-code.html) |
 | Tumour marker tests - Ki-67 and MMR IHC | [Cancer Pathology Tumor Marker Test](ValueSet-CancerPathologyTumorMarkerTest.html) |
 {:.grid}
 

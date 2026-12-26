@@ -16,6 +16,9 @@ imaging `DiagnosticReport` - so it is **not** part of the
 points: before the specimen is taken, at staging, at the MDT, and in imaging of
 the specimen itself.
 
+The report itself is described on [Cancer Imaging Report](StructureDefinition-CancerImagingComposition.html),
+with its [logical model](StructureDefinition-ImagingReport.html).
+
 ### References
 
 - [HL7 Europe Imaging Report](https://hl7.eu/fhir/imaging/en/) (1.0.0-ballot, STU 1 ballot) - FHIR model of the imaging study report in the European context, aligned with IHE RAD and IHE MADO; the imaging counterpart of [HL7 Europe Laboratory Report](https://hl7.eu/fhir/laboratory/), which this guide is based on
@@ -59,9 +62,8 @@ sequenceDiagram
   specimen collection actor alongside endoscopy and theatre.
 - The imaging findings - lesion site, size on imaging, radiological suspicion
   score - are useful **clinical information on the request** (LAB-1). In FHIR the
-  imaging report can be referenced from `ServiceRequest.supportingInfo`; its
-  content is defined by [HL7 Europe Imaging Report](https://hl7.eu/fhir/imaging/en/),
-  not by this guide.
+  [Cancer Imaging Report](StructureDefinition-CancerImagingComposition.html) can be
+  referenced from `ServiceRequest.supportingInfo`.
 
 ### Staging: Clinical and Pathological
 
@@ -101,7 +103,5 @@ NHS England lists pathology as a possible future diagnostic area for the registr
 
 ### Out of Scope
 
-- A FHIR profile of the radiology report - see [HL7 Europe Imaging Report](https://hl7.eu/fhir/imaging/en/).
-  Its content is described by the [Imaging Report logical model](StructureDefinition-ImagingReport.html)
 - MDT-agreed final pretreatment and integrated staging
 - Radiology workflow (ordering, scheduling and reporting of imaging)
