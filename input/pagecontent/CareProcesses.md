@@ -73,6 +73,7 @@ The fictitious examples in this guide follow one person, Ned LIVERPOOL:
 | When | What happens | Where |
 |---|---|---|
 | August 2023 | Colonoscopy biopsy of a caecal mass; the Cancer Pathology Report shows adenocarcinoma with loss of MLH1 and PMS2 | [LAB-35](LAB-35.html#example-lynch-syndrome), [Cancer Pathology Report](StructureDefinition-CancerPathologyComposition.html#what-the-reader-sees) |
+| August 2023 | Staging CT; the Cancer Imaging Report shows a caecal mass with suspicious regional nodes and no distant metastases | [Cancer Imaging Report](StructureDefinition-CancerImagingComposition.html#what-the-reader-sees) |
 | August 2023 | Reflex order to the Genomic Laboratory Hub for MLH1 promoter hypermethylation (Lynch syndrome triage) | [LAB-35](LAB-35.html#example-lynch-syndrome), [Home - worked example](index.html#worked-example-lynch-syndrome) |
 | 2023 - 2026 | Treatment and follow-up | [Cancer Monitoring and Patient-Reported Outcomes](PatientReportedOutcomes.html) |
 | October 2026 | Liver metastases; the MDT judges his prognosis to be last months of life and raises a Task; the Palliative Care Record is completed, shared and printed | [Palliative and End of Life Care](EndOfLifeCare.html#example-scenario), [Palliative Care Record](StructureDefinition-PalliativeCareRecordComposition.html#what-the-reader-sees) |

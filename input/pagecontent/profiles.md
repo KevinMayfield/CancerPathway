@@ -29,6 +29,21 @@ mapped easily. mCODE itself is not a dependency, because it is built on US Core.
 | [Tumor Marker Test](StructureDefinition-TumorMarkerTest.html) | `Observation-resultslab-eu-lab` | Tumor Marker Test | pCR7000/7010 (Ki-67), pCR7020-7050 (MMR IHC) |
 {:.grid}
 
+### Imaging
+
+Profiles for the [Cancer Imaging Report](StructureDefinition-CancerImagingComposition.html),
+based on core FHIR R4. COSD items are from COSD v10 Core - Imaging and Core - Staging.
+
+| Profile | Parent | mCODE equivalent | COSD items |
+|---|---|---|---|
+| [Cancer Imaging Composition](StructureDefinition-CancerImagingComposition.html) | `Composition` | None | - |
+| [Cancer Imaging Diagnostic Report](StructureDefinition-CancerImagingDiagnosticReport.html) | `DiagnosticReport` | None | CR0160, CR0310, CR0320, CR0330, CR1610, CR3110, CR6780 |
+| [Imaging Finding](StructureDefinition-ImagingFinding.html) | `Observation` | None | - |
+| [Clinical TNM Observation](StructureDefinition-ClinicalTNMObservation.html) | `Observation` | TNM profiles, with the clinical codes | CR6980, CR2070 (informs CR0520, CR0540, CR0560, CR0580) |
+{:.grid}
+
+### Notes
+
 **Primary Cancer Condition is temporarily based on core `Condition`.** HL7 Europe
 Base `condition-eu-core` (2.0.1) binds `Condition.code` (additional binding) to the
 eHDSI Illness and Disorder value set (0.2.0), which contains about 3,400 invalid
@@ -38,7 +53,8 @@ reported to HL7 Europe.
 
 **Differences from mCODE**
 
-- Only the **pathological** TNM codes are used (mCODE also allows clinical staging).
+- The pathology TNM profiles use only the **pathological** codes (mCODE also allows clinical
+  staging). Clinical codes are in [Clinical TNM Observation](StructureDefinition-ClinicalTNMObservation.html).
 - Histologic Grade is coded with LOINC `33732-9`; mCODE uses NCI Thesaurus `C18000`.
 - [Neoadjuvant Therapy Indicator](StructureDefinition-NeoadjuvantTherapyIndicator.html)
   is a new extension on TNM Stage Group, for COSD `pCR1000`.
